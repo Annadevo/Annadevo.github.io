@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anna | Portfolio</title>
+  <style>
+    :root {
+      --background: #f7f3ee;
+      --surface: #fffdf9;
+      --text: #403832;
+      --muted: #887d73;
+      --accent: #a78672;
+      --border: #e8dfd6;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    .container {
+      width: min(1080px, 90%);
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    nav a,
+    .project a,
+    .website-list a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    nav a {
+      margin-left: 22px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .intro {
+      padding: 90px 0 70px;
+      max-width: 720px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.08;
+      font-weight: 500;
+      letter-spacing: -2px;
+      margin: 18px 0;
+    }
+
+    .intro p {
+      max-width: 560px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    section {
+      padding: 38px 0 70px;
+    }
+
+    .section-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      font-size: 27px;
+      font-weight: 500;
+      margin: 0;
+    }
+
+    .section-heading span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .project {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .project:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px #4b392010;
+    }
+
+    .project img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1.5;
+      object-fit: cover;
+      background: #eee6de;
+    }
+
+    .project-info {
+      padding: 20px 22px 22px;
+    }
+
+    .project h3 {
+      font-size: 19px;
+      font-weight: 500;
+      margin: 0 0 8px;
+    }
+
+    .project p {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 15px;
+    }
+
+    .project a,
+    .website-list a {
+      color: var(--accent);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .website-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .website-list a {
+      display: block;
+      padding: 17px 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .website-list a:hover {
+      border-color: var(--accent);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 26px 0 36px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 650px) {
+      .intro {
+        padding: 65px 0 45px;
+      }
+
+      .projects,
+      .website-list {
+        grid-template-columns: 1fr;
+      }
+
+      nav a {
+        margin-left: 12px;
+      }
+
+      h1 {
+        letter-spacing: -1px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">ANNA.</div>
+        <div>
+          <a href="#projects">Projects</a>
+          <a href="#websites">Websites</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="intro">
+      <div class="eyebrow">Selected work</div>
+      <h1>A collection of<br>creative projects.</h1>
+      <p>A curated portfolio of social media projects, content and digital work.</p>
+    </div>
+
+    <section id="projects">
+      <div class="section-heading">
+        <h2>Social Media Projects</h2>
+        <span>01 — 04</span>
+      </div>
+
+      <div class="projects">
+        <article class="project">
+          <img src="Snapp%20Team%20Instagram%20Growth%20Case%20Study.png" alt="Snapp Team project">
+          <div class="project-info">
+            <h3>Snapp Team</h3>
+            <p>Social media project</p>
+            <a href="https://www.instagram.com/snapp_team/" target="_blank" rel="noopener">View Instagram ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="Karafs%20Social%20Growth%20Case%20Study%20(1).png" alt="Karafs project">
+          <div class="project-info">
+            <h3>Karafs</h3>
+            <p>Social media project</p>
+            <a href="https://www.instagram.com/karafs.app/" target="_blank" rel="noopener">View Instagram ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="Lamiz%20Coffee%20Instagram%20Transformation.png" alt="Lamiz Coffee project">
+          <div class="project-info">
+            <h3>Lamiz Coffee</h3>
+            <p>Social media project</p>
+            <a href="https://www.instagram.com/lamizcoffee/" target="_blank" rel="noopener">View Instagram ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <img src="Mehrzad%20Clinic%20Instagram%20Growth%20Case%20Study.png" alt="Mehrzad Clinic project">
+          <div class="project-info">
+            <h3>Mehrzad Clinic</h3>
+            <p>Social media project</p>
+            <a href="https://www.instagram.com/kasht.abro.microkasht/" target="_blank" rel="noopener">View Instagram ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="websites">
+      <div class="section-heading">
+        <h2>Websites</h2>
+        <span>Selected links</span>
+      </div>
+
+      <div class="website-list">
+        <a href="https://foroutanomidelectronic.ir" target="_blank" rel="noopener">Foroutan Omid Electronic ↗</a>
+        <a href="https://anygap.ir" target="_blank" rel="noopener">Anygap ↗</a>
+        <a href="https://hooshyariai.ir/" target="_blank" rel="noopener">Hooshyariai ↗</a>
+        <a href="https://drdaneshdoost.com/" target="_blank" rel="noopener">Dr. Daneshdoost ↗</a>
+        <a href="https://mehriziclinic.com" target="_blank" rel="noopener">Mehrizi Clinic ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© Anna — Portfolio</div>
+  </footer>
+</body>
+</html>
